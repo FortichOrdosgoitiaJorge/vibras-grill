@@ -1,0 +1,10 @@
+{
+  // Configuración del Worker en Cloudflare.
+  // "name" debe coincidir con el nombre del Worker (pedidos.vibrasgrill.workers.dev).
+  "name": "pedidos",
+  "compatibility_date": "2026-12-13",
+  "assets": {
+    // Solo se publica lo que está dentro de public/
+    "directory": "./public"
+  }
+}

@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#060403">
+<title>Vibras Grill · Pide aquí</title>
+<meta name="description" content="Carta de Vibras Grill: asados, salchipapas, patacones y picadas. Arma tu pedido y envíalo por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pedidos.vibrasgrill.workers.dev/">
+<meta property="og:title" content="Vibras Grill · Pide aquí">
+<meta property="og:description" content="Asados, salchipapas, patacones y picadas. Arma tu pedido y envíalo por WhatsApp.">
+<meta property="og:image" content="https://pedidos.vibrasgrill.workers.dev/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23060403%22/%3E%3Cg%20transform%3D%22translate%2813%206%29%20scale%28.29%29%22%3E%3Cpath%20d%3D%22M62%20210%20C24%20204%204%20176%206%20142%20C8%20116%2022%20100%2026%2080%20C34%2096%2040%20104%2048%20104%20C40%2080%2046%2050%2064%2028%20C66%2012%2064%206%2060%200%20C80%2014%2092%2036%2090%2062%20C96%2056%20100%2046%2098%2034%20C116%2056%20124%2090%20118%20124%20C122%20118%20126%20110%20126%20100%20C134%20130%20128%20170%20108%20192%20C96%20204%2080%20210%2062%20210Z%22%20fill%3D%22%23C2300E%22%20stroke%3D%22%23FFB23A%22%20stroke-width%3D%228%22/%3E%3Cpath%20d%3D%22M62%20196%20C40%20192%2026%20172%2030%20148%20C32%20134%2040%20124%2042%20112%20C48%20124%2054%20128%2060%20126%20C54%20106%2060%2084%2074%2070%20C76%2086%2084%2096%2086%20112%20C92%20106%2094%2098%2094%2090%20C104%20106%20108%20132%20104%20152%20C100%20178%2084%20196%2062%20196Z%22%20fill%3D%22%23F26A1B%22/%3E%3Cpath%20d%3D%22M64%20184%20C50%20180%2044%20166%2048%20152%20C50%20144%2056%20138%2058%20130%20C62%20140%2068%20142%2072%20138%20C70%20126%2076%20116%2082%20110%20C86%20124%2092%20134%2092%20148%20C92%20168%2080%20184%2064%20184Z%22%20fill%3D%22%23FFC21A%22/%3E%3C/g%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23060403%22/%3E%3Cg%20transform%3D%22translate%2813%206%29%20scale%28.29%29%22%3E%3Cpath%20d%3D%22M62%20210%20C24%20204%204%20176%206%20142%20C8%20116%2022%20100%2026%2080%20C34%2096%2040%20104%2048%20104%20C40%2080%2046%2050%2064%2028%20C66%2012%2064%206%2060%200%20C80%2014%2092%2036%2090%2062%20C96%2056%20100%2046%2098%2034%20C116%2056%20124%2090%20118%20124%20C122%20118%20126%20110%20126%20100%20C134%20130%20128%20170%20108%20192%20C96%20204%2080%20210%2062%20210Z%22%20fill%3D%22%23C2300E%22%20stroke%3D%22%23FFB23A%22%20stroke-width%3D%228%22/%3E%3Cpath%20d%3D%22M62%20196%20C40%20192%2026%20172%2030%20148%20C32%20134%2040%20124%2042%20112%20C48%20124%2054%20128%2060%20126%20C54%20106%2060%2084%2074%2070%20C76%2086%2084%2096%2086%20112%20C92%20106%2094%2098%2094%2090%20C104%20106%20108%20132%20104%20152%20C100%20178%2084%20196%2062%20196Z%22%20fill%3D%22%23F26A1B%22/%3E%3Cpath%20d%3D%22M64%20184%20C50%20180%2044%20166%2048%20152%20C50%20144%2056%20138%2058%20130%20C62%20140%2068%20142%2072%20138%20C70%20126%2076%20116%2082%20110%20C86%20124%2092%20134%2092%20148%20C92%20168%2080%20184%2064%20184Z%22%20fill%3D%22%23FFC21A%22/%3E%3C/g%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{
+  --bg:#060403;--s1:#110c09;--s2:#1a120d;--s3:#241912;--line:#2e2117;
+  --y:#FFC21A;--y2:#F7B70F;--o:#F5973A;--o2:#F26A1B;--red:#D9361A;
+  --t:#fff;--t2:#d8cbbb;--t3:#9c8b78;--wa:#25D366;--wad:#063b1d;
+  --r:18px;--ease:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{margin:0;background:var(--bg);color:var(--t);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+body{background:radial-gradient(900px 500px at 50% -120px,rgba(242,106,27,.22),transparent 70%),var(--bg)}
+button{font:inherit;cursor:pointer;color:inherit}
+.app{max-width:520px;margin:0 auto;padding-bottom:130px;position:relative}
+.demo{display:flex;justify-content:center;padding:10px 14px 0}
+.demo span{font-size:11px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--o);border:1px solid rgba(245,151,58,.35);border-radius:99px;padding:4px 10px}
+
+/* Hero */
+.hero{padding:14px 18px 6px;text-align:center;position:relative}
+.hero .logo{width:100%;max-width:400px;height:auto;display:block;margin:0 auto}
+.hero p{margin:8px 0 0;color:var(--t2);font-size:15px;line-height:1.45}
+.hero p b{color:var(--y)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0 4px}
+.fact{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:5px}
+.fact svg{width:22px;height:22px;stroke:var(--y2)}
+.fact span{font-size:12px;font-weight:600;color:var(--t2);line-height:1.2}
+
+/* Search */
+.search{margin:14px 16px 0;position:relative}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;stroke:var(--t3)}
+.search input{width:100%;height:50px;border-radius:14px;border:1px solid var(--line);background:var(--s1);color:var(--t);padding:0 44px 0 44px;font:inherit;font-size:16px;outline:none;transition:border-color .2s}
+.search input:focus{border-color:var(--y2)}
+.search input::placeholder{color:var(--t3)}
+.search .clr{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:40px;height:40px;border:0;background:none;color:var(--t3);font-size:18px}
+
+/* Tabs */
+nav{position:sticky;top:0;z-index:15;background:rgba(6,4,3,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);margin-top:14px;border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:10px 16px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;display:flex;align-items:center;gap:7px;height:42px;padding:0 15px;border-radius:99px;border:1px solid var(--line);background:var(--s1);font-size:14px;font-weight:600;color:var(--t2);text-decoration:none;transition:all .25s var(--ease)}
+.tab svg{width:18px;height:18px;stroke:currentColor}
+.tab.on{background:var(--y2);border-color:var(--y2);color:#1a0e00}
+
+/* Featured */
+.block-h{display:flex;align-items:flex-end;justify-content:space-between;padding:22px 16px 12px}
+.block-h h2{margin:0;font-family:'Playfair Display',serif;font-weight:900;font-size:24px;letter-spacing:.3px}
+.block-h h2 em{font-style:normal;color:var(--y)}
+.block-h small{color:var(--t3);font-size:12px}
+.rail{display:flex;gap:12px;overflow-x:auto;padding:0 16px 6px;scroll-snap-type:x mandatory;scroll-padding:0 16px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.feat{flex:none;width:232px;scroll-snap-align:start;border-radius:var(--r);overflow:hidden;background:var(--s1);border:1px solid var(--line);text-align:left;padding:0;display:flex;flex-direction:column;transition:transform .2s var(--ease)}
+.feat:active{transform:scale(.98)}
+.feat .art{height:132px}
+.feat .fb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px}
+.feat .fn{font-family:'Playfair Display',serif;font-weight:800;font-size:18px;line-height:1.15}
+.feat .fd{font-size:12px;color:var(--t3);line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:32px}
+.feat .fr{display:flex;align-items:center;justify-content:space-between;margin-top:2px}
+
+/* Art tiles (photo or brand placeholder) */
+.art{position:relative;background:radial-gradient(120% 90% at 20% 10%,#4a2812 0%,#22140c 45%,#130c08 100%);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.art::after{content:"";position:absolute;inset:auto -20% -60% -20%;height:90%;background:radial-gradient(closest-side,rgba(242,106,27,.35),transparent);pointer-events:none}
+.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.art svg.ic{width:46%;height:46%;max-width:64px;max-height:64px;stroke:var(--y2);stroke-width:1.5;position:relative;z-index:1;opacity:.95}
+.art .lbl{position:absolute;left:8px;bottom:7px;z-index:1;font-size:9px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:rgba(255,194,26,.65)}
+
+/* Sections */
+section.cat{padding:6px 16px 0;scroll-margin-top:70px}
+.sh{position:relative;display:inline-flex;align-items:center;height:44px;padding:0 28px 0 22px;margin:22px 0 14px}
+.sh svg{position:absolute;inset:0;width:100%;height:100%}
+.sh h2{position:relative;margin:0;font-family:'Playfair Display',serif;font-weight:900;font-size:21px;letter-spacing:1.5px;color:#1a0e00}
+.item{width:100%;display:flex;gap:14px;align-items:stretch;text-align:left;background:linear-gradient(180deg,var(--s1),#0d0907);border:1px solid var(--line);border-radius:var(--r);padding:12px;margin-bottom:12px;transition:border-color .2s,transform .2s var(--ease)}
+.item:active{transform:scale(.99)}
+.item.in{border-color:rgba(247,183,15,.55)}
+.item .art{flex:none;width:96px;height:96px;border-radius:14px}
+.item .ib{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
+.item .in-n{font-family:'Playfair Display',serif;font-weight:800;font-size:17px;line-height:1.2}
+.item .in-d{font-size:13px;line-height:1.4;color:var(--o)}
+.item .in-o{font-size:12px;color:var(--t3)}
+.item .in-f{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:4px}
+.price{font-family:'Playfair Display',serif;font-weight:800;color:var(--y);font-size:18px;white-space:nowrap}
+.plus{width:40px;height:40px;border-radius:12px;border:0;background:var(--y2);color:#1a0e00;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 4px 14px rgba(247,183,15,.25)}
+.plus svg{width:20px;height:20px;stroke:#1a0e00;stroke-width:2.6}
+.qbadge{min-width:40px;height:40px;border-radius:12px;background:var(--y2);color:#1a0e00;font-weight:800;display:flex;align-items:center;justify-content:center;padding:0 10px}
+.empty{color:var(--t3);text-align:center;padding:40px 20px}
+
+/* Cart bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:14px 14px calc(14px + env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(6,4,3,.95) 35%);transform:translateY(130%);transition:transform .35s var(--ease)}
+.bar.show{transform:none}
+.bar button{width:100%;max-width:492px;margin:0 auto;display:flex;align-items:center;gap:12px;background:var(--wa);color:var(--wad);border:0;border-radius:16px;padding:0 16px;height:60px;font-weight:800;font-size:16px;box-shadow:0 10px 30px rgba(37,211,102,.25)}
+.bar .cnt{background:var(--wad);color:var(--wa);border-radius:10px;min-width:30px;height:30px;display:flex;align-items:center;justify-content:center;font-size:14px}
+.bar .grow{flex:1;text-align:left}
+.bump{animation:bump .4s var(--ease)}
+@keyframes bump{40%{transform:scale(1.04)}}
+
+/* Sheets */
+.scrim{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.65);opacity:0;pointer-events:none;transition:opacity .25s}
+.scrim.show{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:41;max-width:520px;margin:0 auto;max-height:92vh;overflow:auto;background:#0e0a08;border-radius:24px 24px 0 0;border-top:1px solid #3a2a1d;transform:translateY(105%);transition:transform .35s var(--ease);padding-bottom:env(safe-area-inset-bottom)}
+.sheet.show{transform:none}
+.grab{width:42px;height:5px;border-radius:9px;background:#3a2a1d;margin:10px auto 0}
+.x{position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;z-index:3}
+.x svg{width:20px;height:20px;stroke:#fff;stroke-width:2.2}
+.dt .art{height:210px;margin:10px 12px 0;border-radius:18px}
+.dt .art svg.ic{max-width:90px;max-height:90px}
+.pad{padding:16px 18px 20px}
+.dt h3{margin:0;font-family:'Playfair Display',serif;font-weight:900;font-size:26px;line-height:1.15}
+.dt .d{color:var(--o);font-size:14px;line-height:1.5;margin:8px 0 0}
+.dt .p{margin-top:8px}
+.grp{margin-top:18px}
+.grp-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.grp-h b{font-size:15px}
+.grp-h span{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:#1a0e00;background:var(--o);border-radius:6px;padding:3px 7px}
+.radio{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:0 14px;border:1px solid var(--line);border-radius:14px;background:var(--s1);margin-bottom:8px;text-align:left;font-weight:600;font-size:15px}
+.radio i{width:22px;height:22px;border-radius:50%;border:2px solid #5a4632;flex:none;position:relative}
+.radio.on{border-color:var(--y2);background:#1b140b}
+.radio.on i{border-color:var(--y2)}
+.radio.on i::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--y2)}
+textarea,input.f{width:100%;background:var(--s1);border:1px solid var(--line);border-radius:14px;color:var(--t);padding:13px 14px;font:inherit;font-size:16px;outline:none;transition:border-color .2s}
+textarea:focus,input.f:focus{border-color:var(--y2)}
+textarea{min-height:60px;resize:vertical}
+textarea::placeholder,input.f::placeholder{color:var(--t3)}
+.foot{position:sticky;bottom:0;background:linear-gradient(transparent,#0e0a08 30%);padding:16px 18px calc(16px + env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center}
+.step{display:flex;align-items:center;background:var(--s2);border:1px solid var(--line);border-radius:14px;height:54px}
+.step button{width:46px;height:54px;border:0;background:none;display:flex;align-items:center;justify-content:center}
+.step button svg{width:18px;height:18px;stroke:var(--y);stroke-width:2.6}
+.step span{min-width:26px;text-align:center;font-weight:800;font-size:17px}
+.step.sm{height:40px;border-radius:12px}
+.step.sm button{width:36px;height:40px}
+.step.sm span{font-size:15px;min-width:20px}
+.cta{flex:1;height:54px;border-radius:14px;border:0;background:var(--y2);color:#1a0e00;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:space-between;padding:0 18px}
+.cta.wa{background:var(--wa);color:var(--wad);justify-content:center;gap:10px}
+.cta.wa svg{width:22px;height:22px}
+.ct h3{margin:6px 0 4px;font-family:'Playfair Display',serif;font-weight:900;font-size:26px}
+.ct .sub{color:var(--t3);font-size:13px;margin:0 0 8px}
+.ln{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.ln .ib{flex:1;min-width:0}
+.ln .n{font-weight:700;font-size:15px}
+.ln .o{font-size:12px;color:var(--o);margin-top:2px}
+.ln .pp{font-size:13px;color:var(--t2);margin-top:3px}
+.sum{display:flex;justify-content:space-between;align-items:baseline;padding:16px 0 4px}
+.sum span{color:var(--t2);font-weight:600}
+.sum b{font-family:'Playfair Display',serif;font-size:26px;color:var(--y)}
+.lab{display:block;font-size:13px;font-weight:700;color:var(--t2);margin:18px 0 8px}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.seg.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.seg button{height:50px;border-radius:14px;border:1px solid var(--line);background:var(--s1);font-weight:700;font-size:14px;color:var(--t2);display:flex;align-items:center;justify-content:center;gap:7px;transition:all .2s}
+.seg button svg{width:18px;height:18px;stroke:currentColor}
+.seg button.on{background:#1b140b;border-color:var(--y2);color:var(--y)}
+.err{color:#ff9b88;font-size:13px;min-height:18px;margin-top:10px;font-weight:600}
+details{margin-top:16px;border:1px dashed #4a3826;border-radius:14px;padding:0 14px}
+summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-size:14px;font-weight:700;color:var(--o);list-style:none}
+summary::-webkit-details-marker{display:none}
+.wa-prev{background:#0b141a;border-radius:12px;padding:12px;margin-bottom:14px}
+.bubble{background:#005c4b;color:#e9edef;border-radius:10px 2px 10px 10px;padding:10px 12px;font-size:13px;line-height:1.45;white-space:pre-wrap;margin-left:auto;max-width:92%}
+
+.clear{background:none;border:1px solid #5a2a1d;color:#ff9b88;border-radius:12px;height:42px;padding:0 14px;font-weight:700;font-size:13px;display:flex;align-items:center;gap:7px;transition:all .2s}
+.clear svg{width:16px;height:16px;stroke:currentColor;stroke-width:2}
+.clear.arm{background:#5a1d12;border-color:#ff9b88;color:#fff}
+.clr-row{display:flex;justify-content:flex-end;padding-top:12px}
+.prepay{margin-top:16px;border:1px solid var(--y2);background:#17110a;border-radius:16px;padding:16px;text-align:center}
+.prepay .pp-h{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:#1a0e00;background:var(--y2);border-radius:6px;padding:4px 8px}
+.prepay p{font-size:13px;line-height:1.5;color:var(--t2);margin:10px 0 12px}
+.prepay p b{color:var(--y)}
+.prepay img{width:190px;height:190px;border-radius:12px;display:block;margin:0 auto;image-rendering:pixelated}
+.prepay .demo-tag{display:block;font-size:11px;color:var(--o);margin-top:8px;font-weight:600}
+.pp-act{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.pp-act a,.pp-act button{height:44px;border-radius:12px;border:1px solid var(--line);background:var(--s1);color:var(--t);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;text-decoration:none}
+.pp-key{font-size:13px;color:var(--t2);margin-top:12px}
+.pp-key b{color:var(--t);font-size:15px}
+.grid-g{padding:0 16px;margin-bottom:12px}
+.grid-g h3{margin:0 0 8px;font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--o)}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.gcard{border:1px solid var(--line);background:var(--s1);border-radius:14px;min-height:88px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;text-decoration:none;color:var(--t);transition:transform .2s var(--ease),border-color .2s,background .2s}
+.gcard:hover{border-color:rgba(247,183,15,.5)}
+.gcard:active{transform:scale(.96)}
+.gcard svg{width:30px;height:30px;stroke:var(--y2);stroke-width:1.6}
+.gcard b{font-size:13px;line-height:1.2}
+.gcard small{font-size:11px;color:var(--t3)}
+.gdiv{display:flex;align-items:center;gap:12px;margin:36px 16px 2px}
+.gdiv span{font-family:'Playfair Display',serif;font-weight:900;font-size:26px;white-space:nowrap}
+.gdiv span em{font-style:normal;color:var(--y)}
+.gdiv i{flex:1;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--o2),transparent)}
+.row{width:100%;display:flex;align-items:center;gap:12px;text-align:left;background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:10px 10px 10px 14px;margin-bottom:8px;min-height:62px;transition:border-color .2s,transform .2s var(--ease)}
+.row:active{transform:scale(.99)}
+.row.in{border-color:rgba(247,183,15,.55)}
+.row .ri{flex:none;width:36px;height:36px;border-radius:10px;background:#21160e;display:flex;align-items:center;justify-content:center}
+.row .ri svg{width:20px;height:20px;stroke:var(--y2);stroke-width:1.7}
+.row .rn{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.row .rn b{font-size:15px}
+.row .rn small{font-size:12px;color:var(--o);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .price{font-size:16px}
+.legal{font-size:11px;line-height:1.45;color:var(--t3);margin:6px 2px 0}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .55s var(--ease),transform .55s var(--ease)}
+.rv.vis{opacity:1;transform:none}
+.ups{margin-top:16px;border:1px solid var(--line);border-radius:16px;padding:14px;background:#120d09}
+.ups h4{margin:0 0 10px;font-size:14px;display:flex;align-items:center;gap:8px}
+.ups h4 svg{width:18px;height:18px;stroke:var(--y2);stroke-width:1.8}
+.ups-r{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.ups-r::-webkit-scrollbar{display:none}
+.ups-r button{flex:none;border:1px solid #4a3826;background:var(--s1);border-radius:12px;height:44px;padding:0 14px;font-weight:700;font-size:13px;display:flex;align-items:center;gap:6px}
+.ups-r button span{color:var(--y)}
+/* Toast */
+.toast{position:fixed;left:50%;top:16px;z-index:60;transform:translate(-50%,-140%);background:#1b140b;border:1px solid var(--y2);color:var(--t);border-radius:99px;padding:10px 16px;font-size:14px;font-weight:600;display:flex;gap:8px;align-items:center;transition:transform .35s var(--ease);max-width:calc(100% - 32px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.toast svg{width:18px;height:18px;stroke:var(--wa);stroke-width:2.6;flex:none}
+.toast.show{transform:translate(-50%,0)}
+
+footer{text-align:center;color:var(--t3);font-size:12px;padding:30px 16px 10px;line-height:1.6}
+footer b{color:var(--t2)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+@media (min-width:560px){.app{border-left:1px solid #140e0a;border-right:1px solid #140e0a;min-height:100vh}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="demo" id="demoTag" hidden><span>Versión demo</span></div>
+  <header class="hero">
+    <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" role="img" aria-label="Vibras Grill">
+<defs>
+<linearGradient id="gv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE68A"/><stop offset=".45" stop-color="#FFBE1F"/><stop offset="1" stop-color="#F0750F"/></linearGradient>
+<linearGradient id="gy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD54A"/><stop offset="1" stop-color="#F59A1A"/></linearGradient>
+<linearGradient id="ray" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F59A1A"/><stop offset="1" stop-color="#FFD54A"/></linearGradient>
+</defs>
+<line x1="30" y1="86" x2="78" y2="104" stroke="#F26A1B" stroke-opacity=".25" stroke-width="20" stroke-linecap="round"/><line x1="30" y1="86" x2="78" y2="104" stroke="url(#ray)" stroke-width="10" stroke-linecap="round"/><line x1="22" y1="160" x2="72" y2="156" stroke="#F26A1B" stroke-opacity=".25" stroke-width="20" stroke-linecap="round"/><line x1="22" y1="160" x2="72" y2="156" stroke="url(#ray)" stroke-width="10" stroke-linecap="round"/><line x1="36" y1="224" x2="72" y2="198" stroke="#F26A1B" stroke-opacity=".25" stroke-width="20" stroke-linecap="round"/><line x1="36" y1="224" x2="72" y2="198" stroke="url(#ray)" stroke-width="10" stroke-linecap="round"/><line x1="1050" y1="86" x2="1002" y2="104" stroke="#F26A1B" stroke-opacity=".25" stroke-width="20" stroke-linecap="round"/><line x1="1050" y1="86" x2="1002" y2="104" stroke="url(#ray)" stroke-width="10" stroke-linecap="round"/><line x1="1058" y1="160" x2="1008" y2="156" stroke="#F26A1B" stroke-opacity=".25" stroke-width="20" stroke-linecap="round"/><line x1="1058" y1="160" x2="1008" y2="156" stroke="url(#ray)" stroke-width="10" stroke-linecap="round"/><line x1="1044" y1="224" x2="1008" y2="198" stroke="#F26A1B" stroke-opacity=".25" stroke-width="20" stroke-linecap="round"/><line x1="1044" y1="224" x2="1008" y2="198" stroke="url(#ray)" stroke-width="10" stroke-linecap="round"/>
+<g transform="translate(92,38)">
+<path d="M62 210 C24 204 4 176 6 142 C8 116 22 100 26 80 C34 96 40 104 48 104 C40 80 46 50 64 28 C66 12 64 6 60 0 C80 14 92 36 90 62 C96 56 100 46 98 34 C116 56 124 90 118 124 C122 118 126 110 126 100 C134 130 128 170 108 192 C96 204 80 210 62 210Z" fill="none" stroke="#F26A1B" stroke-opacity=".22" stroke-width="22" stroke-linejoin="round"/>
+<path d="M62 210 C24 204 4 176 6 142 C8 116 22 100 26 80 C34 96 40 104 48 104 C40 80 46 50 64 28 C66 12 64 6 60 0 C80 14 92 36 90 62 C96 56 100 46 98 34 C116 56 124 90 118 124 C122 118 126 110 126 100 C134 130 128 170 108 192 C96 204 80 210 62 210Z" fill="#B9280C" stroke="#FFB23A" stroke-width="5" stroke-linejoin="round"/>
+<path d="M62 196 C40 192 26 172 30 148 C32 134 40 124 42 112 C48 124 54 128 60 126 C54 106 60 84 74 70 C76 86 84 96 86 112 C92 106 94 98 94 90 C104 106 108 132 104 152 C100 178 84 196 62 196Z" fill="#E0451A" stroke="#FFB23A" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M64 184 C50 180 44 166 48 152 C50 144 56 138 58 130 C62 140 68 142 72 138 C70 126 76 116 82 110 C86 124 92 134 92 148 C92 168 80 184 64 184Z" fill="#C2300E" stroke="#FFC21A" stroke-width="3.5" stroke-linejoin="round"/></g><g transform="translate(858,38) translate(130,0) scale(-1,1)">
+<path d="M62 210 C24 204 4 176 6 142 C8 116 22 100 26 80 C34 96 40 104 48 104 C40 80 46 50 64 28 C66 12 64 6 60 0 C80 14 92 36 90 62 C96 56 100 46 98 34 C116 56 124 90 118 124 C122 118 126 110 126 100 C134 130 128 170 108 192 C96 204 80 210 62 210Z" fill="none" stroke="#F26A1B" stroke-opacity=".22" stroke-width="22" stroke-linejoin="round"/>
+<path d="M62 210 C24 204 4 176 6 142 C8 116 22 100 26 80 C34 96 40 104 48 104 C40 80 46 50 64 28 C66 12 64 6 60 0 C80 14 92 36 90 62 C96 56 100 46 98 34 C116 56 124 90 118 124 C122 118 126 110 126 100 C134 130 128 170 108 192 C96 204 80 210 62 210Z" fill="#B9280C" stroke="#FFB23A" stroke-width="5" stroke-linejoin="round"/>
+<path d="M62 196 C40 192 26 172 30 148 C32 134 40 124 42 112 C48 124 54 128 60 126 C54 106 60 84 74 70 C76 86 84 96 86 112 C92 106 94 98 94 90 C104 106 108 132 104 152 C100 178 84 196 62 196Z" fill="#E0451A" stroke="#FFB23A" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M64 184 C50 180 44 166 48 152 C50 144 56 138 58 130 C62 140 68 142 72 138 C70 126 76 116 82 110 C86 124 92 134 92 148 C92 168 80 184 64 184Z" fill="#C2300E" stroke="#FFC21A" stroke-width="3.5" stroke-linejoin="round"/></g>
+<g transform="translate(220.0,185) scale(1.6820)">
+<path d="M3.0 -67.0 -2.0 -68.5V-70.0H10.0Q15.200000000000001 -70.0 18.5 -67.65Q21.8 -65.3 23.5 -61.5L41.2 -21.200000000000003L57.5 -65.5L50.0 -68.5V-70.0H68.5V-68.5L60.5 -65.5L36.0 1.0H33.0ZM73.5 0.0V-1.5L79.5 -3.0V-67.0L73.5 -68.5V-70.0H102.0V-68.5L96.0 -67.0V-3.0L102.0 -1.5V0.0ZM114.0 -1.5 120.0 -3.0V-67.0L114.0 -68.5V-70.0H141.0Q156.2 -70.0 163.35 -65.15Q170.5 -60.300000000000004 170.5 -52.5Q170.5 -47.1 167.4 -43.8Q164.3 -40.5 159.5 -38.900000000000006Q154.4 -37.1 148.5 -37.0V-36.5Q155.8 -36.2 161.2 -34.300000000000004Q166.7 -32.5 170.35 -28.700000000000003Q174.0 -24.900000000000002 174.0 -19.0Q174.0 -10.100000000000001 166.7 -5.050000000000001Q159.4 0.0 143.0 0.0H114.0ZM141.0 -38.0Q144.3 -38.0 147.15 -39.85Q150.0 -41.7 151.75 -45.050000000000004Q153.5 -48.400000000000006 153.5 -52.5Q153.5 -56.900000000000006 151.75 -60.300000000000004Q150.0 -63.7 147.15 -65.6Q144.3 -67.5 141.0 -67.5H136.5V-38.0ZM143.0 -2.5Q149.2 -2.5 153.1 -6.9Q157.0 -11.3 157.0 -19.0Q157.0 -26.700000000000003 153.1 -31.1Q149.2 -35.5 143.0 -35.5H136.5V-2.5ZM184.0 -1.5 190.0 -3.0V-67.0L184.0 -68.5V-70.0H210.5Q227.5 -70.0 235.0 -64.85Q242.5 -59.7 242.5 -50.5Q242.5 -44.300000000000004 239.2 -40.45Q235.9 -36.6 230.7 -34.7Q225.2 -32.6 219.0 -32.5V-32.0Q222.7 -31.8 225.5 -30.900000000000002Q232.5 -28.700000000000003 235.0 -23.0L244.0 -3.0L249.0 -1.5V0.0H235.0Q226.8 0.0 223.0 -8.5L213.0 -31.0H206.5V-3.0L213.5 -1.5V0.0H184.0ZM210.5 -33.5Q217.5 -33.5 221.5 -37.900000000000006Q225.5 -42.300000000000004 225.5 -50.5Q225.5 -58.7 221.5 -63.1Q217.5 -67.5 210.5 -67.5H206.5V-33.5ZM249.0 -1.5 257.0 -4.5 284.5 -71.0H287.5L316.0 -3.0L321.0 -1.5V0.0H309.0Q303.8 0.0 300.5 -2.35Q297.2 -4.7 295.6 -8.5L290.5 -20.5H266.6L260.0 -4.5L267.5 -1.5V0.0H249.0ZM267.6 -23.0H289.5L278.5 -49.300000000000004ZM337.2 -1.7000000000000002Q334.4 -3.1 332.5 -5.0Q331.1 -2.7 329.0 -0.9Q327.2 0.4 327.0 0.5H324.5V-18.5H328.5Q330.0 -13.600000000000001 332.7 -9.700000000000001Q338.8 -1.0 348.5 -1.0Q354.2 -1.0 357.6 -4.4Q361.0 -7.800000000000001 361.0 -13.5Q361.0 -16.8 359.05 -19.4Q357.1 -22.0 354.20000000000005 -24.0Q351.3 -26.0 346.1 -29.0Q339.5 -32.7 335.4 -35.7Q331.3 -38.7 328.4 -43.25Q325.5 -47.800000000000004 325.5 -54.0Q325.5 -58.900000000000006 328.25 -62.85Q331.0 -66.8 336.5 -69.15Q342.0 -71.5 350.0 -71.5Q355.8 -71.5 361.6 -68.2Q363.8 -67.0 366.0 -65.0Q367.7 -67.60000000000001 369.5 -69.10000000000001Q371.3 -70.4 371.5 -70.5H374.0V-51.5H370.0Q368.7 -56.300000000000004 366.1 -60.2Q363.7 -64.0 360.15 -66.5Q356.6 -69.0 352.0 -69.0Q348.1 -69.0 345.3 -65.9Q342.5 -62.800000000000004 342.5 -58.0Q342.5 -54.300000000000004 344.65 -51.35000000000001Q346.8 -48.400000000000006 349.95000000000005 -46.2Q353.1 -44.0 358.5 -40.900000000000006Q364.8 -37.300000000000004 368.70000000000005 -34.5Q372.6 -31.700000000000003 375.3 -27.550000000000004Q378.0 -23.400000000000002 378.0 -18.0Q378.0 -12.600000000000001 374.9 -8.15Q371.8 -3.7 365.6 -1.1Q359.4 1.5 350.5 1.5Q343.4 1.5 337.2 -1.7000000000000002Z" fill="none" stroke="#F26A1B" stroke-opacity=".28" stroke-width="13.1" stroke-linejoin="round"/>
+<path d="M3.0 -67.0 -2.0 -68.5V-70.0H10.0Q15.200000000000001 -70.0 18.5 -67.65Q21.8 -65.3 23.5 -61.5L41.2 -21.200000000000003L57.5 -65.5L50.0 -68.5V-70.0H68.5V-68.5L60.5 -65.5L36.0 1.0H33.0ZM73.5 0.0V-1.5L79.5 -3.0V-67.0L73.5 -68.5V-70.0H102.0V-68.5L96.0 -67.0V-3.0L102.0 -1.5V0.0ZM114.0 -1.5 120.0 -3.0V-67.0L114.0 -68.5V-70.0H141.0Q156.2 -70.0 163.35 -65.15Q170.5 -60.300000000000004 170.5 -52.5Q170.5 -47.1 167.4 -43.8Q164.3 -40.5 159.5 -38.900000000000006Q154.4 -37.1 148.5 -37.0V-36.5Q155.8 -36.2 161.2 -34.300000000000004Q166.7 -32.5 170.35 -28.700000000000003Q174.0 -24.900000000000002 174.0 -19.0Q174.0 -10.100000000000001 166.7 -5.050000000000001Q159.4 0.0 143.0 0.0H114.0ZM141.0 -38.0Q144.3 -38.0 147.15 -39.85Q150.0 -41.7 151.75 -45.050000000000004Q153.5 -48.400000000000006 153.5 -52.5Q153.5 -56.900000000000006 151.75 -60.300000000000004Q150.0 -63.7 147.15 -65.6Q144.3 -67.5 141.0 -67.5H136.5V-38.0ZM143.0 -2.5Q149.2 -2.5 153.1 -6.9Q157.0 -11.3 157.0 -19.0Q157.0 -26.700000000000003 153.1 -31.1Q149.2 -35.5 143.0 -35.5H136.5V-2.5ZM184.0 -1.5 190.0 -3.0V-67.0L184.0 -68.5V-70.0H210.5Q227.5 -70.0 235.0 -64.85Q242.5 -59.7 242.5 -50.5Q242.5 -44.300000000000004 239.2 -40.45Q235.9 -36.6 230.7 -34.7Q225.2 -32.6 219.0 -32.5V-32.0Q222.7 -31.8 225.5 -30.900000000000002Q232.5 -28.700000000000003 235.0 -23.0L244.0 -3.0L249.0 -1.5V0.0H235.0Q226.8 0.0 223.0 -8.5L213.0 -31.0H206.5V-3.0L213.5 -1.5V0.0H184.0ZM210.5 -33.5Q217.5 -33.5 221.5 -37.900000000000006Q225.5 -42.300000000000004 225.5 -50.5Q225.5 -58.7 221.5 -63.1Q217.5 -67.5 210.5 -67.5H206.5V-33.5ZM249.0 -1.5 257.0 -4.5 284.5 -71.0H287.5L316.0 -3.0L321.0 -1.5V0.0H309.0Q303.8 0.0 300.5 -2.35Q297.2 -4.7 295.6 -8.5L290.5 -20.5H266.6L260.0 -4.5L267.5 -1.5V0.0H249.0ZM267.6 -23.0H289.5L278.5 -49.300000000000004ZM337.2 -1.7000000000000002Q334.4 -3.1 332.5 -5.0Q331.1 -2.7 329.0 -0.9Q327.2 0.4 327.0 0.5H324.5V-18.5H328.5Q330.0 -13.600000000000001 332.7 -9.700000000000001Q338.8 -1.0 348.5 -1.0Q354.2 -1.0 357.6 -4.4Q361.0 -7.800000000000001 361.0 -13.5Q361.0 -16.8 359.05 -19.4Q357.1 -22.0 354.20000000000005 -24.0Q351.3 -26.0 346.1 -29.0Q339.5 -32.7 335.4 -35.7Q331.3 -38.7 328.4 -43.25Q325.5 -47.800000000000004 325.5 -54.0Q325.5 -58.900000000000006 328.25 -62.85Q331.0 -66.8 336.5 -69.15Q342.0 -71.5 350.0 -71.5Q355.8 -71.5 361.6 -68.2Q363.8 -67.0 366.0 -65.0Q367.7 -67.60000000000001 369.5 -69.10000000000001Q371.3 -70.4 371.5 -70.5H374.0V-51.5H370.0Q368.7 -56.300000000000004 366.1 -60.2Q363.7 -64.0 360.15 -66.5Q356.6 -69.0 352.0 -69.0Q348.1 -69.0 345.3 -65.9Q342.5 -62.800000000000004 342.5 -58.0Q342.5 -54.300000000000004 344.65 -51.35000000000001Q346.8 -48.400000000000006 349.95000000000005 -46.2Q353.1 -44.0 358.5 -40.900000000000006Q364.8 -37.300000000000004 368.70000000000005 -34.5Q372.6 -31.700000000000003 375.3 -27.550000000000004Q378.0 -23.400000000000002 378.0 -18.0Q378.0 -12.600000000000001 374.9 -8.15Q371.8 -3.7 365.6 -1.1Q359.4 1.5 350.5 1.5Q343.4 1.5 337.2 -1.7000000000000002Z" fill="none" stroke="#A8240A" stroke-width="5.4" stroke-linejoin="round"/>
+<path d="M3.0 -67.0 -2.0 -68.5V-70.0H10.0Q15.200000000000001 -70.0 18.5 -67.65Q21.8 -65.3 23.5 -61.5L41.2 -21.200000000000003L57.5 -65.5L50.0 -68.5V-70.0H68.5V-68.5L60.5 -65.5L36.0 1.0H33.0ZM73.5 0.0V-1.5L79.5 -3.0V-67.0L73.5 -68.5V-70.0H102.0V-68.5L96.0 -67.0V-3.0L102.0 -1.5V0.0ZM114.0 -1.5 120.0 -3.0V-67.0L114.0 -68.5V-70.0H141.0Q156.2 -70.0 163.35 -65.15Q170.5 -60.300000000000004 170.5 -52.5Q170.5 -47.1 167.4 -43.8Q164.3 -40.5 159.5 -38.900000000000006Q154.4 -37.1 148.5 -37.0V-36.5Q155.8 -36.2 161.2 -34.300000000000004Q166.7 -32.5 170.35 -28.700000000000003Q174.0 -24.900000000000002 174.0 -19.0Q174.0 -10.100000000000001 166.7 -5.050000000000001Q159.4 0.0 143.0 0.0H114.0ZM141.0 -38.0Q144.3 -38.0 147.15 -39.85Q150.0 -41.7 151.75 -45.050000000000004Q153.5 -48.400000000000006 153.5 -52.5Q153.5 -56.900000000000006 151.75 -60.300000000000004Q150.0 -63.7 147.15 -65.6Q144.3 -67.5 141.0 -67.5H136.5V-38.0ZM143.0 -2.5Q149.2 -2.5 153.1 -6.9Q157.0 -11.3 157.0 -19.0Q157.0 -26.700000000000003 153.1 -31.1Q149.2 -35.5 143.0 -35.5H136.5V-2.5ZM184.0 -1.5 190.0 -3.0V-67.0L184.0 -68.5V-70.0H210.5Q227.5 -70.0 235.0 -64.85Q242.5 -59.7 242.5 -50.5Q242.5 -44.300000000000004 239.2 -40.45Q235.9 -36.6 230.7 -34.7Q225.2 -32.6 219.0 -32.5V-32.0Q222.7 -31.8 225.5 -30.900000000000002Q232.5 -28.700000000000003 235.0 -23.0L244.0 -3.0L249.0 -1.5V0.0H235.0Q226.8 0.0 223.0 -8.5L213.0 -31.0H206.5V-3.0L213.5 -1.5V0.0H184.0ZM210.5 -33.5Q217.5 -33.5 221.5 -37.900000000000006Q225.5 -42.300000000000004 225.5 -50.5Q225.5 -58.7 221.5 -63.1Q217.5 -67.5 210.5 -67.5H206.5V-33.5ZM249.0 -1.5 257.0 -4.5 284.5 -71.0H287.5L316.0 -3.0L321.0 -1.5V0.0H309.0Q303.8 0.0 300.5 -2.35Q297.2 -4.7 295.6 -8.5L290.5 -20.5H266.6L260.0 -4.5L267.5 -1.5V0.0H249.0ZM267.6 -23.0H289.5L278.5 -49.300000000000004ZM337.2 -1.7000000000000002Q334.4 -3.1 332.5 -5.0Q331.1 -2.7 329.0 -0.9Q327.2 0.4 327.0 0.5H324.5V-18.5H328.5Q330.0 -13.600000000000001 332.7 -9.700000000000001Q338.8 -1.0 348.5 -1.0Q354.2 -1.0 357.6 -4.4Q361.0 -7.800000000000001 361.0 -13.5Q361.0 -16.8 359.05 -19.4Q357.1 -22.0 354.20000000000005 -24.0Q351.3 -26.0 346.1 -29.0Q339.5 -32.7 335.4 -35.7Q331.3 -38.7 328.4 -43.25Q325.5 -47.800000000000004 325.5 -54.0Q325.5 -58.900000000000006 328.25 -62.85Q331.0 -66.8 336.5 -69.15Q342.0 -71.5 350.0 -71.5Q355.8 -71.5 361.6 -68.2Q363.8 -67.0 366.0 -65.0Q367.7 -67.60000000000001 369.5 -69.10000000000001Q371.3 -70.4 371.5 -70.5H374.0V-51.5H370.0Q368.7 -56.300000000000004 366.1 -60.2Q363.7 -64.0 360.15 -66.5Q356.6 -69.0 352.0 -69.0Q348.1 -69.0 345.3 -65.9Q342.5 -62.800000000000004 342.5 -58.0Q342.5 -54.300000000000004 344.65 -51.35000000000001Q346.8 -48.400000000000006 349.95000000000005 -46.2Q353.1 -44.0 358.5 -40.900000000000006Q364.8 -37.300000000000004 368.70000000000005 -34.5Q372.6 -31.700000000000003 375.3 -27.550000000000004Q378.0 -23.400000000000002 378.0 -18.0Q378.0 -12.600000000000001 374.9 -8.15Q371.8 -3.7 365.6 -1.1Q359.4 1.5 350.5 1.5Q343.4 1.5 337.2 -1.7000000000000002Z" fill="url(#gv)"/>
+</g>
+<g fill="none" stroke="url(#gy)" stroke-linecap="round"><path stroke-width="8" d="M196 258 C250 236 304 228 372 226" /><path stroke-width="5.5" d="M222 280 C270 264 318 258 368 256" /></g><g transform="translate(1080,0) scale(-1,1)"><g fill="none" stroke="url(#gy)" stroke-linecap="round"><path stroke-width="8" d="M196 258 C250 236 304 228 372 226" /><path stroke-width="5.5" d="M222 280 C270 264 318 258 368 256" /></g></g>
+<g transform="translate(398.0,264) scale(1.0653)">
+<path d="M65.5 -31.8Q68.10000000000001 -31.8 69.60000000000001 -30.0Q71.10000000000001 -28.200000000000003 71.10000000000001 -25.0Q71.10000000000001 -24.200000000000003 71.0 -23.35Q70.9 -22.5 70.7 -21.900000000000002Q68.60000000000001 -22.400000000000002 66.10000000000001 -22.5Q65.5 -18.1 62.900000000000006 -13.25Q60.300000000000004 -8.4 56.60000000000001 -4.15Q52.900000000000006 0.1 48.5 3.3Q44.1 6.5 39.800000000000004 7.6000000000000005Q26.400000000000002 7.300000000000001 20.25 0.6500000000000004Q14.100000000000001 -6.0 14.100000000000001 -20.1Q14.100000000000001 -30.400000000000002 17.900000000000002 -40.050000000000004Q21.700000000000003 -49.7 28.000000000000004 -57.2Q34.300000000000004 -64.7 42.45 -69.25Q50.6 -73.8 59.400000000000006 -73.8Q66.3 -73.8 70.15 -70.9Q74.0 -68.0 74.0 -62.7Q74.0 -59.2 72.35 -56.2Q70.7 -53.2 66.9 -49.7Q64.60000000000001 -50.400000000000006 62.900000000000006 -52.150000000000006Q61.2 -53.900000000000006 60.800000000000004 -56.2Q64.2 -58.7 65.6 -60.800000000000004Q67.0 -62.900000000000006 67.0 -65.8Q67.0 -70.4 61.5 -70.4Q57.0 -70.4 51.85 -67.05000000000001Q46.7 -63.7 41.5 -57.400000000000006Q34.1 -48.5 30.700000000000003 -39.05Q27.3 -29.6 27.3 -17.8Q27.3 -13.4 28.200000000000003 -9.8Q29.1 -6.2 30.6 -3.5Q32.1 -0.8 34.150000000000006 0.8000000000000002Q36.2 2.4000000000000004 38.6 2.6Q41.800000000000004 1.9000000000000001 45.0 -0.65Q48.2 -3.2 50.85 -6.65Q53.5 -10.100000000000001 55.35 -14.05Q57.2 -18.0 57.6 -21.6Q54.800000000000004 -21.0 52.25 -20.450000000000003Q49.7 -19.900000000000002 47.400000000000006 -19.900000000000002Q44.400000000000006 -19.900000000000002 42.150000000000006 -21.400000000000002Q39.900000000000006 -22.900000000000002 39.1 -25.5Q40.900000000000006 -26.5 44.35000000000001 -27.6Q47.800000000000004 -28.700000000000003 51.7 -29.650000000000002Q55.6 -30.6 59.35 -31.200000000000003Q63.1 -31.8 65.5 -31.8ZM147.10000000000002 -55.1Q147.10000000000002 -50.300000000000004 144.95000000000002 -46.050000000000004Q142.8 -41.800000000000004 139.0 -38.45Q135.2 -35.1 130.1 -32.8Q125.0 -30.5 119.0 -29.700000000000003Q120.5 -25.200000000000003 122.65 -20.450000000000003Q124.80000000000001 -15.700000000000001 127.30000000000001 -11.3Q129.8 -6.9 132.5 -3.2Q135.2 0.5 137.8 2.9000000000000004Q137.3 3.9000000000000004 136.35000000000002 4.9Q135.4 5.9 134.15 6.75Q132.9 7.6000000000000005 131.55 8.15Q130.2 8.700000000000001 129.0 8.700000000000001Q126.80000000000001 8.700000000000001 124.80000000000001 6.6000000000000005Q122.80000000000001 4.5 120.75 -0.050000000000000266Q118.7 -4.6000000000000005 116.45 -11.850000000000001Q114.2 -19.1 111.5 -29.3Q110.4 -29.3 109.30000000000001 -29.3Q108.2 -29.3 107.6 -29.5Q106.9 -29.900000000000002 106.1 -30.900000000000002Q103.4 -25.1 101.30000000000001 -20.0Q99.2 -14.9 97.55000000000001 -10.15Q95.9 -5.4 94.65 -0.9500000000000002Q93.4 3.5 92.5 8.1Q89.1 7.300000000000001 86.6 5.2Q84.1 3.1 81.9 -0.7000000000000001Q82.3 -1.6 82.75 -2.45Q83.2 -3.3000000000000003 83.9 -4.8500000000000005Q84.6 -6.4 85.65 -8.8Q86.7 -11.200000000000001 88.45 -15.200000000000003Q90.2 -19.200000000000003 92.65 -25.0Q95.1 -30.8 98.6 -39.1Q100.2 -42.800000000000004 101.35 -45.60000000000001Q102.5 -48.400000000000006 103.4 -50.95Q104.30000000000001 -53.5 105.05000000000001 -56.05Q105.80000000000001 -58.6 106.6 -61.900000000000006Q102.0 -60.300000000000004 98.05 -58.35000000000001Q94.1 -56.400000000000006 91.5 -54.2Q90.6 -54.800000000000004 89.65 -56.0Q88.7 -57.2 87.9 -58.650000000000006Q87.1 -60.1 86.5 -61.6Q85.9 -63.1 85.8 -64.3Q88.8 -66.3 93.15 -68.0Q97.5 -69.7 102.4 -70.95Q107.30000000000001 -72.2 112.4 -72.9Q117.5 -73.60000000000001 121.9 -73.60000000000001Q133.9 -73.60000000000001 140.5 -68.65Q147.10000000000002 -63.7 147.10000000000002 -55.1ZM122.7 -63.5Q122.0 -62.6 120.5 -59.900000000000006Q119.0 -57.2 117.05 -53.45Q115.1 -49.7 112.95 -45.300000000000004Q110.80000000000001 -40.900000000000006 108.80000000000001 -36.6Q116.30000000000001 -36.6 122.60000000000001 -38.0Q128.9 -39.400000000000006 133.5 -41.95Q138.10000000000002 -44.5 140.65 -47.95Q143.2 -51.400000000000006 143.2 -55.6Q143.2 -60.6 139.6 -63.25Q136.0 -65.9 128.5 -65.9Q126.80000000000001 -65.9 125.10000000000001 -65.75Q123.4 -65.60000000000001 121.5 -65.4ZM155.20000000000002 -5.7Q155.20000000000002 -9.3 156.35000000000002 -15.05Q157.50000000000003 -20.8 159.35000000000002 -27.450000000000003Q161.20000000000002 -34.1 163.60000000000002 -41.05Q166.00000000000003 -48.0 168.50000000000003 -54.1Q171.00000000000003 -60.2 173.40000000000003 -64.80000000000001Q175.8 -69.4 177.70000000000002 -71.4Q178.70000000000002 -71.3 180.35000000000002 -70.65Q182.00000000000003 -70.0 183.70000000000005 -69.1Q185.40000000000003 -68.2 186.8 -67.15Q188.20000000000002 -66.10000000000001 188.60000000000002 -65.2Q185.70000000000002 -62.6 182.85000000000002 -57.35Q180.00000000000003 -52.1 177.35000000000002 -45.400000000000006Q174.70000000000002 -38.7 172.40000000000003 -31.25Q170.10000000000002 -23.8 168.40000000000003 -16.8Q166.70000000000002 -9.8 165.75 -3.8000000000000003Q164.8 2.2 164.8 5.9Q164.8 7.6000000000000005 165.10000000000002 8.0Q162.90000000000003 7.9 161.90000000000003 7.25Q160.90000000000003 6.6000000000000005 160.35000000000002 5.8500000000000005Q159.8 5.1000000000000005 159.35000000000002 4.3500000000000005Q158.90000000000003 3.6 158.00000000000003 3.2Q157.3 2.9000000000000004 156.8 1.8000000000000003Q156.3 0.7000000000000001 155.95000000000002 -0.6499999999999999Q155.60000000000002 -2.0 155.40000000000003 -3.4000000000000004Q155.20000000000002 -4.800000000000001 155.20000000000002 -5.7ZM224.90000000000003 -5.7Q227.40000000000003 -1.4000000000000001 227.40000000000003 2.6Q227.40000000000003 3.5 227.25000000000003 4.25Q227.10000000000002 5.0 226.90000000000003 5.800000000000001Q225.20000000000002 5.6000000000000005 223.35000000000002 5.5Q221.50000000000003 5.4 219.50000000000003 5.4Q217.10000000000002 5.4 214.65000000000003 5.550000000000001Q212.20000000000002 5.7 209.20000000000002 6.0Q206.20000000000002 6.300000000000001 202.5 6.800000000000001Q198.8 7.300000000000001 193.90000000000003 8.1Q191.60000000000002 7.300000000000001 189.3 4.95Q187.00000000000003 2.6 185.00000000000003 -0.7000000000000001Q186.00000000000003 -2.9000000000000004 187.50000000000003 -6.15Q189.00000000000003 -9.4 191.00000000000003 -14.05Q193.00000000000003 -18.7 195.45000000000005 -24.950000000000003Q197.90000000000003 -31.200000000000003 200.70000000000002 -39.400000000000006Q202.50000000000003 -44.800000000000004 203.8 -48.900000000000006Q205.10000000000002 -53.0 206.15000000000003 -56.85Q207.20000000000002 -60.7 208.20000000000002 -64.9Q209.20000000000002 -69.10000000000001 210.40000000000003 -74.60000000000001Q214.40000000000003 -73.8 217.35000000000002 -71.65Q220.3 -69.5 223.00000000000003 -65.5Q222.20000000000002 -64.2 220.90000000000003 -61.300000000000004Q219.60000000000002 -58.400000000000006 217.85000000000002 -54.25Q216.10000000000002 -50.1 214.00000000000003 -44.85Q211.90000000000003 -39.6 209.60000000000002 -33.6Q207.40000000000003 -27.700000000000003 205.3 -22.5Q203.20000000000002 -17.3 201.55 -13.100000000000001Q199.90000000000003 -8.9 198.90000000000003 -5.9Q197.90000000000003 -2.9000000000000004 197.90000000000003 -1.4000000000000001Q199.50000000000003 -1.5 200.8 -1.6Q202.10000000000002 -1.7000000000000002 203.50000000000003 -1.9500000000000002Q204.90000000000003 -2.2 206.55 -2.5500000000000003Q208.20000000000002 -2.9000000000000004 210.50000000000003 -3.5Q212.50000000000003 -4.0 214.20000000000005 -4.35Q215.90000000000003 -4.7 217.55 -4.95Q219.20000000000002 -5.2 220.95000000000002 -5.35Q222.70000000000002 -5.5 224.90000000000003 -5.7ZM278.90000000000003 -5.7Q281.40000000000003 -1.4000000000000001 281.40000000000003 2.6Q281.40000000000003 3.5 281.25 4.25Q281.1 5.0 280.90000000000003 5.800000000000001Q279.20000000000005 5.6000000000000005 277.35 5.5Q275.5 5.4 273.5 5.4Q271.1 5.4 268.65000000000003 5.550000000000001Q266.20000000000005 5.7 263.20000000000005 6.0Q260.20000000000005 6.300000000000001 256.5 6.800000000000001Q252.8 7.300000000000001 247.90000000000003 8.1Q245.60000000000002 7.300000000000001 243.3 4.95Q241.00000000000003 2.6 239.00000000000003 -0.7000000000000001Q240.00000000000003 -2.9000000000000004 241.50000000000003 -6.15Q243.00000000000003 -9.4 245.00000000000003 -14.05Q247.00000000000003 -18.7 249.45000000000005 -24.950000000000003Q251.90000000000003 -31.200000000000003 254.70000000000002 -39.400000000000006Q256.5 -44.800000000000004 257.8 -48.900000000000006Q259.1 -53.0 260.15000000000003 -56.85Q261.20000000000005 -60.7 262.20000000000005 -64.9Q263.20000000000005 -69.10000000000001 264.40000000000003 -74.60000000000001Q268.40000000000003 -73.8 271.35 -71.65Q274.3 -69.5 277.0 -65.5Q276.20000000000005 -64.2 274.90000000000003 -61.300000000000004Q273.6 -58.400000000000006 271.85 -54.25Q270.1 -50.1 268.0 -44.85Q265.90000000000003 -39.6 263.6 -33.6Q261.40000000000003 -27.700000000000003 259.30000000000007 -22.5Q257.20000000000005 -17.3 255.55000000000004 -13.100000000000001Q253.90000000000003 -8.9 252.90000000000003 -5.9Q251.90000000000003 -2.9000000000000004 251.90000000000003 -1.4000000000000001Q253.50000000000003 -1.5 254.8 -1.6Q256.1 -1.7000000000000002 257.5 -1.9500000000000002Q258.90000000000003 -2.2 260.55000000000007 -2.5500000000000003Q262.20000000000005 -2.9000000000000004 264.5 -3.5Q266.5 -4.0 268.20000000000005 -4.35Q269.90000000000003 -4.7 271.55000000000007 -4.95Q273.20000000000005 -5.2 274.95000000000005 -5.35Q276.70000000000005 -5.5 278.90000000000003 -5.7Z" fill="none" stroke="#A8240A" stroke-width="7.5" stroke-linejoin="round"/>
+<path d="M65.5 -31.8Q68.10000000000001 -31.8 69.60000000000001 -30.0Q71.10000000000001 -28.200000000000003 71.10000000000001 -25.0Q71.10000000000001 -24.200000000000003 71.0 -23.35Q70.9 -22.5 70.7 -21.900000000000002Q68.60000000000001 -22.400000000000002 66.10000000000001 -22.5Q65.5 -18.1 62.900000000000006 -13.25Q60.300000000000004 -8.4 56.60000000000001 -4.15Q52.900000000000006 0.1 48.5 3.3Q44.1 6.5 39.800000000000004 7.6000000000000005Q26.400000000000002 7.300000000000001 20.25 0.6500000000000004Q14.100000000000001 -6.0 14.100000000000001 -20.1Q14.100000000000001 -30.400000000000002 17.900000000000002 -40.050000000000004Q21.700000000000003 -49.7 28.000000000000004 -57.2Q34.300000000000004 -64.7 42.45 -69.25Q50.6 -73.8 59.400000000000006 -73.8Q66.3 -73.8 70.15 -70.9Q74.0 -68.0 74.0 -62.7Q74.0 -59.2 72.35 -56.2Q70.7 -53.2 66.9 -49.7Q64.60000000000001 -50.400000000000006 62.900000000000006 -52.150000000000006Q61.2 -53.900000000000006 60.800000000000004 -56.2Q64.2 -58.7 65.6 -60.800000000000004Q67.0 -62.900000000000006 67.0 -65.8Q67.0 -70.4 61.5 -70.4Q57.0 -70.4 51.85 -67.05000000000001Q46.7 -63.7 41.5 -57.400000000000006Q34.1 -48.5 30.700000000000003 -39.05Q27.3 -29.6 27.3 -17.8Q27.3 -13.4 28.200000000000003 -9.8Q29.1 -6.2 30.6 -3.5Q32.1 -0.8 34.150000000000006 0.8000000000000002Q36.2 2.4000000000000004 38.6 2.6Q41.800000000000004 1.9000000000000001 45.0 -0.65Q48.2 -3.2 50.85 -6.65Q53.5 -10.100000000000001 55.35 -14.05Q57.2 -18.0 57.6 -21.6Q54.800000000000004 -21.0 52.25 -20.450000000000003Q49.7 -19.900000000000002 47.400000000000006 -19.900000000000002Q44.400000000000006 -19.900000000000002 42.150000000000006 -21.400000000000002Q39.900000000000006 -22.900000000000002 39.1 -25.5Q40.900000000000006 -26.5 44.35000000000001 -27.6Q47.800000000000004 -28.700000000000003 51.7 -29.650000000000002Q55.6 -30.6 59.35 -31.200000000000003Q63.1 -31.8 65.5 -31.8ZM147.10000000000002 -55.1Q147.10000000000002 -50.300000000000004 144.95000000000002 -46.050000000000004Q142.8 -41.800000000000004 139.0 -38.45Q135.2 -35.1 130.1 -32.8Q125.0 -30.5 119.0 -29.700000000000003Q120.5 -25.200000000000003 122.65 -20.450000000000003Q124.80000000000001 -15.700000000000001 127.30000000000001 -11.3Q129.8 -6.9 132.5 -3.2Q135.2 0.5 137.8 2.9000000000000004Q137.3 3.9000000000000004 136.35000000000002 4.9Q135.4 5.9 134.15 6.75Q132.9 7.6000000000000005 131.55 8.15Q130.2 8.700000000000001 129.0 8.700000000000001Q126.80000000000001 8.700000000000001 124.80000000000001 6.6000000000000005Q122.80000000000001 4.5 120.75 -0.050000000000000266Q118.7 -4.6000000000000005 116.45 -11.850000000000001Q114.2 -19.1 111.5 -29.3Q110.4 -29.3 109.30000000000001 -29.3Q108.2 -29.3 107.6 -29.5Q106.9 -29.900000000000002 106.1 -30.900000000000002Q103.4 -25.1 101.30000000000001 -20.0Q99.2 -14.9 97.55000000000001 -10.15Q95.9 -5.4 94.65 -0.9500000000000002Q93.4 3.5 92.5 8.1Q89.1 7.300000000000001 86.6 5.2Q84.1 3.1 81.9 -0.7000000000000001Q82.3 -1.6 82.75 -2.45Q83.2 -3.3000000000000003 83.9 -4.8500000000000005Q84.6 -6.4 85.65 -8.8Q86.7 -11.200000000000001 88.45 -15.200000000000003Q90.2 -19.200000000000003 92.65 -25.0Q95.1 -30.8 98.6 -39.1Q100.2 -42.800000000000004 101.35 -45.60000000000001Q102.5 -48.400000000000006 103.4 -50.95Q104.30000000000001 -53.5 105.05000000000001 -56.05Q105.80000000000001 -58.6 106.6 -61.900000000000006Q102.0 -60.300000000000004 98.05 -58.35000000000001Q94.1 -56.400000000000006 91.5 -54.2Q90.6 -54.800000000000004 89.65 -56.0Q88.7 -57.2 87.9 -58.650000000000006Q87.1 -60.1 86.5 -61.6Q85.9 -63.1 85.8 -64.3Q88.8 -66.3 93.15 -68.0Q97.5 -69.7 102.4 -70.95Q107.30000000000001 -72.2 112.4 -72.9Q117.5 -73.60000000000001 121.9 -73.60000000000001Q133.9 -73.60000000000001 140.5 -68.65Q147.10000000000002 -63.7 147.10000000000002 -55.1ZM122.7 -63.5Q122.0 -62.6 120.5 -59.900000000000006Q119.0 -57.2 117.05 -53.45Q115.1 -49.7 112.95 -45.300000000000004Q110.80000000000001 -40.900000000000006 108.80000000000001 -36.6Q116.30000000000001 -36.6 122.60000000000001 -38.0Q128.9 -39.400000000000006 133.5 -41.95Q138.10000000000002 -44.5 140.65 -47.95Q143.2 -51.400000000000006 143.2 -55.6Q143.2 -60.6 139.6 -63.25Q136.0 -65.9 128.5 -65.9Q126.80000000000001 -65.9 125.10000000000001 -65.75Q123.4 -65.60000000000001 121.5 -65.4ZM155.20000000000002 -5.7Q155.20000000000002 -9.3 156.35000000000002 -15.05Q157.50000000000003 -20.8 159.35000000000002 -27.450000000000003Q161.20000000000002 -34.1 163.60000000000002 -41.05Q166.00000000000003 -48.0 168.50000000000003 -54.1Q171.00000000000003 -60.2 173.40000000000003 -64.80000000000001Q175.8 -69.4 177.70000000000002 -71.4Q178.70000000000002 -71.3 180.35000000000002 -70.65Q182.00000000000003 -70.0 183.70000000000005 -69.1Q185.40000000000003 -68.2 186.8 -67.15Q188.20000000000002 -66.10000000000001 188.60000000000002 -65.2Q185.70000000000002 -62.6 182.85000000000002 -57.35Q180.00000000000003 -52.1 177.35000000000002 -45.400000000000006Q174.70000000000002 -38.7 172.40000000000003 -31.25Q170.10000000000002 -23.8 168.40000000000003 -16.8Q166.70000000000002 -9.8 165.75 -3.8000000000000003Q164.8 2.2 164.8 5.9Q164.8 7.6000000000000005 165.10000000000002 8.0Q162.90000000000003 7.9 161.90000000000003 7.25Q160.90000000000003 6.6000000000000005 160.35000000000002 5.8500000000000005Q159.8 5.1000000000000005 159.35000000000002 4.3500000000000005Q158.90000000000003 3.6 158.00000000000003 3.2Q157.3 2.9000000000000004 156.8 1.8000000000000003Q156.3 0.7000000000000001 155.95000000000002 -0.6499999999999999Q155.60000000000002 -2.0 155.40000000000003 -3.4000000000000004Q155.20000000000002 -4.800000000000001 155.20000000000002 -5.7ZM224.90000000000003 -5.7Q227.40000000000003 -1.4000000000000001 227.40000000000003 2.6Q227.40000000000003 3.5 227.25000000000003 4.25Q227.10000000000002 5.0 226.90000000000003 5.800000000000001Q225.20000000000002 5.6000000000000005 223.35000000000002 5.5Q221.50000000000003 5.4 219.50000000000003 5.4Q217.10000000000002 5.4 214.65000000000003 5.550000000000001Q212.20000000000002 5.7 209.20000000000002 6.0Q206.20000000000002 6.300000000000001 202.5 6.800000000000001Q198.8 7.300000000000001 193.90000000000003 8.1Q191.60000000000002 7.300000000000001 189.3 4.95Q187.00000000000003 2.6 185.00000000000003 -0.7000000000000001Q186.00000000000003 -2.9000000000000004 187.50000000000003 -6.15Q189.00000000000003 -9.4 191.00000000000003 -14.05Q193.00000000000003 -18.7 195.45000000000005 -24.950000000000003Q197.90000000000003 -31.200000000000003 200.70000000000002 -39.400000000000006Q202.50000000000003 -44.800000000000004 203.8 -48.900000000000006Q205.10000000000002 -53.0 206.15000000000003 -56.85Q207.20000000000002 -60.7 208.20000000000002 -64.9Q209.20000000000002 -69.10000000000001 210.40000000000003 -74.60000000000001Q214.40000000000003 -73.8 217.35000000000002 -71.65Q220.3 -69.5 223.00000000000003 -65.5Q222.20000000000002 -64.2 220.90000000000003 -61.300000000000004Q219.60000000000002 -58.400000000000006 217.85000000000002 -54.25Q216.10000000000002 -50.1 214.00000000000003 -44.85Q211.90000000000003 -39.6 209.60000000000002 -33.6Q207.40000000000003 -27.700000000000003 205.3 -22.5Q203.20000000000002 -17.3 201.55 -13.100000000000001Q199.90000000000003 -8.9 198.90000000000003 -5.9Q197.90000000000003 -2.9000000000000004 197.90000000000003 -1.4000000000000001Q199.50000000000003 -1.5 200.8 -1.6Q202.10000000000002 -1.7000000000000002 203.50000000000003 -1.9500000000000002Q204.90000000000003 -2.2 206.55 -2.5500000000000003Q208.20000000000002 -2.9000000000000004 210.50000000000003 -3.5Q212.50000000000003 -4.0 214.20000000000005 -4.35Q215.90000000000003 -4.7 217.55 -4.95Q219.20000000000002 -5.2 220.95000000000002 -5.35Q222.70000000000002 -5.5 224.90000000000003 -5.7ZM278.90000000000003 -5.7Q281.40000000000003 -1.4000000000000001 281.40000000000003 2.6Q281.40000000000003 3.5 281.25 4.25Q281.1 5.0 280.90000000000003 5.800000000000001Q279.20000000000005 5.6000000000000005 277.35 5.5Q275.5 5.4 273.5 5.4Q271.1 5.4 268.65000000000003 5.550000000000001Q266.20000000000005 5.7 263.20000000000005 6.0Q260.20000000000005 6.300000000000001 256.5 6.800000000000001Q252.8 7.300000000000001 247.90000000000003 8.1Q245.60000000000002 7.300000000000001 243.3 4.95Q241.00000000000003 2.6 239.00000000000003 -0.7000000000000001Q240.00000000000003 -2.9000000000000004 241.50000000000003 -6.15Q243.00000000000003 -9.4 245.00000000000003 -14.05Q247.00000000000003 -18.7 249.45000000000005 -24.950000000000003Q251.90000000000003 -31.200000000000003 254.70000000000002 -39.400000000000006Q256.5 -44.800000000000004 257.8 -48.900000000000006Q259.1 -53.0 260.15000000000003 -56.85Q261.20000000000005 -60.7 262.20000000000005 -64.9Q263.20000000000005 -69.10000000000001 264.40000000000003 -74.60000000000001Q268.40000000000003 -73.8 271.35 -71.65Q274.3 -69.5 277.0 -65.5Q276.20000000000005 -64.2 274.90000000000003 -61.300000000000004Q273.6 -58.400000000000006 271.85 -54.25Q270.1 -50.1 268.0 -44.85Q265.90000000000003 -39.6 263.6 -33.6Q261.40000000000003 -27.700000000000003 259.30000000000007 -22.5Q257.20000000000005 -17.3 255.55000000000004 -13.100000000000001Q253.90000000000003 -8.9 252.90000000000003 -5.9Q251.90000000000003 -2.9000000000000004 251.90000000000003 -1.4000000000000001Q253.50000000000003 -1.5 254.8 -1.6Q256.1 -1.7000000000000002 257.5 -1.9500000000000002Q258.90000000000003 -2.2 260.55000000000007 -2.5500000000000003Q262.20000000000005 -2.9000000000000004 264.5 -3.5Q266.5 -4.0 268.20000000000005 -4.35Q269.90000000000003 -4.7 271.55000000000007 -4.95Q273.20000000000005 -5.2 274.95000000000005 -5.35Q276.70000000000005 -5.5 278.90000000000003 -5.7Z" fill="url(#gy)" stroke="url(#gy)" stroke-width="2.3" stroke-linejoin="round"/>
+</g>
+</svg>
+    <p>Asados, salchipapas y patacones con toda la vibra.<br>Arma tu pedido y <b>envíalo directo a WhatsApp</b>.</p>
+    <div class="facts">
+      <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v8H3z"/><path d="M14 10h4l3 3v2h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg><span>Domicilios</span></div>
+      <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span>Para recoger</span></div>
+      <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/><path d="M7 15h3"/></svg><span>Efectivo · Transferencia</span></div>
+    </div>
+  </header>
+
+  <div class="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    <label for="q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Buscar en la carta</label>
+    <input id="q" type="search" placeholder="¿Qué se te antoja? Ej: picada, pollo…" autocomplete="off">
+    <button class="clr" id="qclr" type="button" aria-label="Borrar búsqueda" hidden>✕</button>
+  </div>
+
+  <nav aria-label="Categorías"><div class="tabs" id="tabs"></div></nav>
+
+  <div id="featWrap">
+    <div class="block-h"><h2>Para <em>antojarse</em></h2><small>Desliza →</small></div>
+    <div class="rail" id="rail"></div>
+  </div>
+
+  <div id="gridWrap">
+    <div class="block-h"><h2>Explora la <em>carta</em></h2><small>Toca una categoría</small></div>
+    <div id="cgrid"></div>
+  </div>
+
+  <main id="menu"></main>
+
+  <footer><b>Vibras Grill</b><br>Pedidos por WhatsApp · Precios en pesos colombianos</footer>
+</div>
+
+<div class="bar" id="bar"><button id="openCart" type="button"><span class="cnt" id="cnt">0</span><span class="grow">Ver mi pedido</span><span id="barTotal">$0</span></button></div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span id="toastT"></span></div>
+
+<div class="scrim" id="scrim"></div>
+
+<div class="sheet dt" id="dSheet" role="dialog" aria-modal="true" aria-labelledby="dName">
+  <div class="grab"></div>
+  <button class="x" type="button" data-close aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="art" id="dArt"></div>
+  <div class="pad">
+    <h3 id="dName"></h3>
+    <p class="d" id="dDesc"></p>
+    <div class="price p" id="dPrice"></div>
+    <div class="grp" id="dOpts"></div>
+    <div class="grp"><div class="grp-h"><b>¿Algo especial?</b></div><textarea id="dNote" placeholder="Ej: sin cebolla, salsas aparte…"></textarea></div>
+  </div>
+  <div class="foot">
+    <div class="step"><button type="button" id="dMinus" aria-label="Quitar uno"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg></button><span id="dQty">1</span><button type="button" id="dPlus" aria-label="Agregar uno"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div>
+    <button class="cta" type="button" id="dAdd"><span>Agregar</span><span id="dTotal"></span></button>
+  </div>
+</div>
+
+<div class="sheet ct" id="cSheet" role="dialog" aria-modal="true" aria-labelledby="cTitle">
+  <div class="grab"></div>
+  <button class="x" type="button" data-close aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="pad">
+    <h3 id="cTitle">Tu pedido</h3>
+    <p class="sub">Revisa, completa tus datos y lo envías por WhatsApp.</p>
+    <div id="lines"></div>
+    <div id="ups"></div>
+    <div class="clr-row"><button type="button" class="clear" id="clearCart"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg><span id="clearT">Vaciar pedido</span></button></div>
+    <div class="sum"><span>Total</span><b id="total">$0</b></div>
+
+    <label class="lab" for="nombre">Tu nombre</label>
+    <input class="f" id="nombre" autocomplete="name" placeholder="¿A nombre de quién?">
+
+    <span class="lab">¿Cómo lo quieres?</span>
+    <div class="seg" id="entrega">
+      <button type="button" class="on" data-v="Domicilio"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v8H3z"/><path d="M14 10h4l3 3v2h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>Domicilio</button>
+      <button type="button" data-v="Recoger en el local"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>Recoger</button>
+    </div>
+    <div id="dirBox">
+      <label class="lab" for="dir">Dirección</label>
+      <input class="f" id="dir" autocomplete="street-address" placeholder="Barrio, calle, # casa / apto">
+    </div>
+
+    <div id="pickBox" style="display:none">
+      <label class="lab" for="hora">¿A qué hora pasas a recoger? (opcional)</label>
+      <input class="f" id="hora" placeholder="Ej: 7:30 p. m.">
+    </div>
+    <span class="lab">¿Cómo vas a pagar?</span>
+    <div class="seg" id="pago">
+      <button type="button" class="on" data-v="Efectivo">Efectivo</button>
+      <button type="button" data-v="Transferencia">Transferencia</button>
+    </div>
+
+    <div class="prepay" id="cashPick" style="display:none">
+      <span class="pp-h">Pago en efectivo</span>
+      <p>Pagas al llegar al local. Para que tu comida esté recién hecha, <b>la empezamos a preparar cuando nos escribas que vas en camino.</b></p>
+    </div>
+    <div class="prepay" id="prepay" style="display:none">
+      <span class="pp-h">Pago anticipado</span>
+      <p>Pagas antes de que preparemos tu pedido. Paga <b id="ppTotal">$0</b> con el QR o la llave, envía el pedido y luego manda el comprobante en el mismo chat de WhatsApp.</p>
+      <img id="payQR" src="pago-qr.png" alt="QR de pago de Vibras Grill">
+      <span class="demo-tag">QR de prueba · se reemplaza por el QR real del negocio</span>
+      <div class="pp-key">Llave / número: <b id="payKey"></b></div>
+      <div class="pp-act">
+        <a id="dlQR" download="QR-pago-Vibras-Grill.png" href="pago-qr.png">Guardar QR</a>
+        <button type="button" id="copyKey">Copiar llave</button>
+      </div>
+    </div>
+    <details>
+      <summary>Ver cómo le llega el pedido al restaurante</summary>
+      <div class="wa-prev"><div class="bubble" id="preview"></div></div>
+    </details>
+    <div class="err" id="err" role="alert"></div>
+  </div>
+  <div class="foot">
+    <button class="cta wa" type="button" id="send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/></svg>Enviar pedido por WhatsApp</button>
+  </div>
+</div>
+
+<script src="menu.js"></script>
+<script>
+/* La configuración y la carta están en menu.js */
+const {WHATSAPP} = window.CONFIG;
+const GROUPS = window.GROUPS, MENU = window.MENU;
+
+const IC = {
+  entradas:'<path d="M3 21L21 3"/><circle cx="8" cy="16" r="2.6"/><circle cx="12.5" cy="11.5" r="2.6"/><rect x="14.6" y="5.6" width="4.4" height="4.4" rx="1" transform="rotate(45 16.8 7.8)"/>',
+  asados:'<path d="M4 13c0-4 4-7 9-7 4.5 0 7 2.4 7 5.5 0 4-4 7.5-9.5 7.5C6.5 19 4 16.5 4 13z"/><path d="M9 15l5-6M12 16l5-6M7 12l3-4"/>',
+  picadas:'<rect x="2" y="9" width="16" height="9" rx="4.5"/><path d="M18 13.5h4"/><circle cx="7" cy="13.5" r="1.6"/><circle cx="12" cy="13" r="1.6"/><path d="M6 6l1 3M10 5v4M14 6l-1 3"/>',
+  salchipapa:'<path d="M5 10h14l-2 11H7z"/><path d="M8 10l-1-7M11 10l-.3-8M14 10l.5-7.5M17 10l1.5-6"/>',
+  patacones:'<circle cx="12" cy="12" r="8.5"/><path d="M7 9c2 1 3-1 5 0s3-1 5 0M7 13c2 1 3-1 5 0s3-1 5 0M8 16.5c2 1 3-1 4.5 0"/>',
+  arepas:'<ellipse cx="12" cy="13" rx="9" ry="6.5"/><path d="M7 16l3-6M11 17.5l3.5-8M15.5 16l2.5-5"/>',
+  hamburguesas:'<path d="M4 10a8 5.5 0 0 1 16 0z"/><path d="M3 13.2h18"/><path d="M4 16.4h16l-1 3.1H5z"/><path d="M9 7.2h.01M12 6.4h.01M15 7.2h.01"/>',
+  perros:'<rect x="2" y="9" width="20" height="7.5" rx="3.75"/><path d="M5 12.7c2-1.6 3 1.6 5 0s3 1.6 5 0 3 1.6 4 0"/>',
+  taco:'<path d="M3 17.5a9 9 0 0 1 18 0z"/><path d="M7.5 13.5l1 2M12 11.5v3M16.5 13.5l-1 2"/>',
+  pastas:'<path d="M3 12h18a9 6.5 0 0 1-18 0z"/><path d="M7.5 12c0-4 2-6 1.5-9M12 12c0-4 1-6 0-9M16.5 12c0-3 1.5-5 3-8"/>',
+  lasanas:'<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10.5h18M3 15h18"/><path d="M6 8.3c1.5-1 3 1 4.5 0s3 1 4.5 0 2 .8 3 0"/>',
+  carta:'<path d="M3 17h18"/><path d="M5 17a7 7 0 0 1 14 0"/><path d="M12 9.5V7.5M10 7h4"/><path d="M4 20h16"/>',
+  jugos:'<path d="M6 7h12l-1.5 14h-9z"/><path d="M12 7l2-5h3"/><path d="M6.6 12h10.8"/>',
+  gaseosas:'<path d="M10 2h4v3l2 3v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8l2-3z"/><path d="M8 12h8M8 16h8"/>',
+  especiales:'<path d="M7 3h10l-.5 5a4.5 4.5 0 0 1-9 0z"/><path d="M12 12.5V20M8.5 21h7"/>'
+};
+const icon = (k,cls="") => `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k]}</svg>`;
+
+/* ---------- helpers ---------- */
+const $ = s => document.querySelector(s);
+const fmt = n => "$" + n.toLocaleString("es-CO");
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const BRUSH = '<svg viewBox="0 0 300 46" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12 C30 4 90 7 150 5 C210 3 260 6 296 4 L288 14 L298 22 L286 30 C240 42 170 40 110 41 C70 42 30 44 8 40 L16 30 L2 22 Z" fill="#F7B70F"/></svg>';
+const PLUS = '<svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
+const ALL = [];
+MENU.forEach(c => c.items.forEach(it => { it.cat = c.id; it.uid = ALL.length; it.fn = (c.pre && !it.np && !it.n.toLowerCase().includes(c.pre.toLowerCase())) ? c.pre+" "+it.n : it.n; ALL.push(it); }));
+const CAT = Object.fromEntries(MENU.map(c=>[c.id,c]));
+const seen = new Set(); // secciones ya animadas
+const fromPrice = it => it.o && it.o.pr ? Math.min(...it.o.pr) : it.p;
+const art = (it, big) => `<div class="art"${big?' id="dArtIn"':''}>${it.img ? `<img src="${esc(it.img)}" alt="${esc(it.n)}" loading="lazy">` : icon(it.cat,"ic") + (big?'<span class="lbl">Foto próximamente</span>':'')}</div>`;
+
+/* ---------- cart ---------- */
+const cart = []; // {uid, opt, note, q, p}
+const qtyOf = uid => cart.filter(l => l.uid === uid).reduce((a,l)=>a+l.q,0);
+const totals = () => cart.reduce((a,l)=>({c:a.c+l.q, t:a.t+l.q*l.p}),{c:0,t:0});
+
+/* ---------- render ---------- */
+function renderTabs(){
+  $("#tabs").innerHTML = MENU.map((c,i)=>`<a href="#${c.id}" class="tab${i?'':' on'}" data-t="${c.id}">${icon(c.id)}${c.t}</a>`).join("");
+}
+function renderGrid(){
+  $("#cgrid").innerHTML = Object.entries(GROUPS).map(([g,label])=>{
+    const cs = MENU.filter(c=>c.g===g);
+    return `<div class="grid-g"><h3>${label}</h3><div class="cgrid">${cs.map(c=>`<a class="gcard" href="#${c.id}" data-t="${c.id}">${icon(c.id)}<b>${c.t}</b><small>${c.items.length} ${c.items.length===1?'opción':'opciones'}</small></a>`).join("")}</div></div>`;
+  }).join("");
+}
+function renderFeat(){
+  $("#rail").innerHTML = ALL.filter(i=>i.f).map(it=>`<button type="button" class="feat" data-open="${it.uid}">
+    ${art(it)}<div class="fb"><div class="fn">${esc(it.fn)}</div><div class="fd">${esc(it.d||"")}</div>
+    <div class="fr"><span class="price">${fmt(fromPrice(it))}</span><span class="plus" aria-hidden="true">${PLUS}</span></div></div></button>`).join("");
+}
+function renderMenu(filter=""){
+  const q = filter.trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+  const norm = s => (s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+  let html = "", any = false;
+  let lastG = "";
+  MENU.forEach(c=>{
+    const items = c.items.filter(it => !q || norm(it.fn+" "+it.d+" "+(it.o?it.o.v.join(" "):"")+" "+c.t).includes(q));
+    if(!items.length) return; any = true;
+    if(c.g!==lastG){ lastG=c.g; const w=GROUPS[c.g].split(" "); html += `<div class="gdiv" aria-hidden="true"><span>${w.length>1?w.slice(0,-1).join(" ")+" <em>"+w.at(-1)+"</em>":"<em>"+w[0]+"</em>"}</span><i></i></div>`; }
+    html += `<section class="cat${seen.has(c.id)||q?'':' rv'}" id="${c.id}"><div class="sh">${BRUSH}<h2>${c.t.toUpperCase()}</h2></div>`;
+    items.forEach(it=>{
+      const n = qtyOf(it.uid);
+      const from = it.o&&it.o.pr&&new Set(it.o.pr).size>1 ? '<small style="font-size:12px;color:var(--t3);font-family:Inter">desde </small>' : '';
+      const right = n?`<span class="qbadge" aria-label="${n} en tu pedido">${n}</span>`:`<span class="plus" aria-hidden="true">${PLUS}</span>`;
+      if(c.cp){
+        html += `<button type="button" class="row${n?' in':''}" data-open="${it.uid}"><span class="ri">${icon(c.id)}</span>
+          <span class="rn"><b>${esc(it.n)}</b>${it.o?`<small>${esc(it.o.v.join(" · "))}</small>`:(it.d?`<small>${esc(it.d)}</small>`:"")}</span>
+          <span class="price">${from}${fmt(fromPrice(it))}</span>${right}</button>`;
+      } else {
+        html += `<button type="button" class="item${n?' in':''}" data-open="${it.uid}">
+        ${art(it)}
+        <div class="ib"><div class="in-n">${esc(it.n)}</div>
+        ${it.d?`<div class="in-d">${esc(it.d)}</div>`:""}
+        ${it.o?`<div class="in-o">${it.o.v.length} opciones</div>`:""}
+        <div class="in-f"><span class="price">${from}${fmt(fromPrice(it))}</span>${right}</div></div></button>`;
+      }
+    });
+    if(c.legal) html += `<p class="legal">El exceso de alcohol es perjudicial para la salud. Prohíbase el expendio de bebidas embriagantes a menores de edad.</p>`;
+    html += `</section>`;
+  });
+  $("#menu").innerHTML = any ? html : `<p class="empty">No encontramos “${esc(filter)}”. Prueba con otra palabra.</p>`;
+  $("#featWrap").style.display = q ? "none" : ""; $("#gridWrap").style.display = q ? "none" : "";
+  observe();
+}
+function refresh(bump){
+  const {c,t} = totals();
+  $("#bar").classList.toggle("show", c>0);
+  $("#cnt").textContent = c; $("#barTotal").textContent = fmt(t); $("#total").textContent = fmt(t); $("#ppTotal").textContent = fmt(t);
+  if(bump){ const b=$("#openCart"); b.classList.remove("bump"); void b.offsetWidth; b.classList.add("bump"); }
+  renderMenu($("#q").value);
+  renderLines(); renderUps(); preview();
+}
+
+/* ---------- sheets ---------- */
+let openSheet = null;
+function show(el){ openSheet = el; $("#scrim").classList.add("show"); el.classList.add("show"); document.body.style.overflow="hidden"; setTimeout(()=>el.querySelector(".x").focus(),50); }
+function hide(){ if(!openSheet) return; openSheet.classList.remove("show"); $("#scrim").classList.remove("show"); document.body.style.overflow=""; openSheet=null; }
+$("#scrim").onclick = hide;
+document.addEventListener("keydown", e=>{ if(e.key==="Escape") hide(); });
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=hide);
+
+/* item detail */
+let cur = null, curOpt = 0, curQty = 1;
+function unitPrice(){ return cur.o && cur.o.pr ? cur.o.pr[curOpt] : cur.p; }
+function openItem(uid){
+  cur = ALL[uid]; curOpt = 0; curQty = 1;
+  $("#dArt").outerHTML = `<div class="art" id="dArt">${cur.img?`<img src="${esc(cur.img)}" alt="${esc(cur.n)}">`:icon(cur.cat,"ic")+'<span class="lbl">Foto próximamente</span>'}</div>`;
+  $("#dName").textContent = cur.fn;
+  $("#dDesc").textContent = cur.d || ""; $("#dDesc").style.display = cur.d ? "" : "none";
+  $("#dNote").value = "";
+  drawOpts(); drawQty(); show($("#dSheet"));
+}
+function drawOpts(){
+  $("#dPrice").textContent = fmt(unitPrice());
+  if(!cur.o){ $("#dOpts").innerHTML=""; return; }
+  $("#dOpts").innerHTML = `<div class="grp-h"><b>${esc(cur.o.t)}</b><span>Obligatorio</span></div>` +
+    cur.o.v.map((v,i)=>`<button type="button" class="radio${i===curOpt?' on':''}" role="radio" aria-checked="${i===curOpt}" data-opt="${i}"><i></i><span style="flex:1">${esc(v)}</span>${cur.o.pr?`<span class="price" style="font-size:15px">${fmt(cur.o.pr[i])}</span>`:''}</button>`).join("");
+}
+function drawQty(){ $("#dQty").textContent = curQty; $("#dTotal").textContent = fmt(unitPrice()*curQty); }
+$("#dOpts").addEventListener("click", e=>{ const b=e.target.closest("[data-opt]"); if(!b) return; curOpt=+b.dataset.opt; drawOpts(); drawQty(); });
+$("#dMinus").onclick = ()=>{ if(curQty>1){curQty--; drawQty();} };
+$("#dPlus").onclick = ()=>{ curQty++; drawQty(); };
+$("#dAdd").onclick = ()=>{
+  const opt = cur.o ? cur.o.v[curOpt] : "", note = $("#dNote").value.trim(), p = unitPrice();
+  const ex = cart.find(l=>l.uid===cur.uid && l.opt===opt && l.note===note);
+  ex ? ex.q += curQty : cart.push({uid:cur.uid, opt, note, q:curQty, p});
+  hide(); toast(`${curQty} × ${cur.fn} agregado`); refresh(true);
+};
+
+/* cart */
+function renderUps(){
+  const box=$("#ups");
+  const hasDrink = cart.some(l=>CAT[ALL[l.uid].cat].g==="bebidas");
+  if(!cart.length || hasDrink){ box.innerHTML=""; return; }
+  const picks=["Jugo natural","Gaseosa personal","Michelada"].map(n=>ALL.find(i=>i.n===n)).filter(Boolean);
+  box.innerHTML = `<div class="ups"><h4>${icon("jugos")}¿Algo para tomar?</h4><div class="ups-r">${picks.map(it=>`<button type="button" data-upopen="${it.uid}">${esc(it.n)} <span>${fmt(fromPrice(it))}</span></button>`).join("")}</div></div>`;
+}
+function renderLines(){
+  $("#lines").innerHTML = cart.length ? cart.map((l,i)=>{ const it=ALL[l.uid]; return `<div class="ln">
+    <div class="ib"><div class="n">${esc(it.fn)}</div>${l.opt?`<div class="o">${esc(l.opt)}</div>`:""}${l.note?`<div class="o" style="color:var(--t3)">“${esc(l.note)}”</div>`:""}<div class="pp">${fmt(l.p*l.q)}</div></div>
+    <div class="step sm"><button type="button" data-ldec="${i}" aria-label="Quitar uno de ${esc(it.fn)}"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg></button><span>${l.q}</span><button type="button" data-linc="${i}" aria-label="Agregar uno de ${esc(it.fn)}"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div>`; }).join("")
+    : `<p class="empty" style="padding:20px 0">Tu pedido está vacío.</p>`;
+}
+$("#lines").addEventListener("click", e=>{
+  const b=e.target.closest("button"); if(!b) return;
+  if(b.dataset.linc){ cart[+b.dataset.linc].q++; }
+  if(b.dataset.ldec){ const i=+b.dataset.ldec; cart[i].q--; if(cart[i].q<=0) cart.splice(i,1); }
+  refresh(); if(!cart.length) hide();
+});
+$("#openCart").onclick = ()=>{ disarm(); $("#err").textContent=""; show($("#cSheet")); };
+
+function seg(id, cb){ const box=$("#"+id); box.addEventListener("click",e=>{const b=e.target.closest("button"); if(!b) return; box.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b)); cb&&cb(b.dataset.v); preview();}); }
+function payUI(){
+  const pick = segVal("entrega")!=="Domicilio", cash = segVal("pago")==="Efectivo";
+  $("#dirBox").style.display = pick ? "none" : "";
+  $("#pickBox").style.display = pick ? "" : "none";
+  $("#prepay").style.display = !cash ? "" : "none";
+  $("#cashPick").style.display = pick && cash ? "" : "none";
+}
+seg("entrega", payUI);
+seg("pago", payUI);
+$("#copyKey").onclick = async ()=>{ try{ await navigator.clipboard.writeText($("#payKey").textContent); toast("Llave copiada"); }catch(e){ toast("No se pudo copiar"); } };
+const segVal = id => $("#"+id+" button.on").dataset.v;
+["nombre","dir","hora"].forEach(id=>$("#"+id).addEventListener("input",preview));
+
+function buildMsg(){
+  const {t} = totals();
+  let m = "¡Hola Vibras Grill! 🔥 Quiero hacer este pedido:\n\n";
+  cart.forEach(l=>{ const it=ALL[l.uid]; m += `• ${l.q} × ${it.fn}${l.opt?" — "+l.opt:""}  ${fmt(l.p*l.q)}\n${l.note?"   Nota: "+l.note+"\n":""}`; });
+  m += `\n*TOTAL: ${fmt(t)}*\n\n`;
+  m += `👤 ${$("#nombre").value.trim() || "(nombre)"}\n`;
+  const ent = segVal("entrega");
+  if(ent==="Domicilio"){ m += `🛵 Domicilio: ${$("#dir").value.trim() || "(dirección)"}\n`; m += segVal("pago")==="Efectivo" ? `💵 Pago en efectivo al recibir` : `💳 Pago ANTICIPADO por transferencia — envío el comprobante aquí 👇`; }
+  else { const h=$("#hora").value.trim(), pg=segVal("pago");
+    m += `🏃 Recojo en el local${h?" a las "+h:""}\n`;
+    m += pg==="Efectivo" ? `💵 Pago en efectivo al recoger — les escribo cuando vaya en camino` : `💳 Pago ANTICIPADO por transferencia — envío el comprobante aquí 👇`; }
+  return m;
+}
+function preview(){ $("#preview").textContent = buildMsg(); }
+
+$("#send").onclick = ()=>{
+  const err=$("#err");
+  if(!cart.length){ err.textContent="Agrega al menos un producto."; return; }
+  if(!$("#nombre").value.trim()){ err.textContent="Escribe tu nombre para el pedido."; $("#nombre").focus(); return; }
+  if(segVal("entrega")==="Domicilio" && !$("#dir").value.trim()){ err.textContent="Escribe la dirección del domicilio."; $("#dir").focus(); return; }
+  err.textContent="";
+  window.location.href = "https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(buildMsg());
+};
+
+
+/* vaciar pedido (doble toque para confirmar) */
+let armT;
+function disarm(){ clearTimeout(armT); $("#clearCart").classList.remove("arm"); $("#clearT").textContent="Vaciar pedido"; }
+$("#clearCart").onclick = ()=>{
+  const b=$("#clearCart");
+  if(!b.classList.contains("arm")){ b.classList.add("arm"); $("#clearT").textContent="¿Seguro? Toca otra vez"; clearTimeout(armT); armT=setTimeout(disarm,3000); return; }
+  disarm(); cart.length=0; refresh(); hide(); toast("Pedido vaciado");
+};
+
+/* toast */
+let tt; function toast(s){ $("#toastT").textContent=s; $("#toast").classList.add("show"); clearTimeout(tt); tt=setTimeout(()=>$("#toast").classList.remove("show"),1800); }
+
+/* open item from card */
+document.addEventListener("click", e=>{
+  const u = e.target.closest("[data-upopen]"); if(u){ hide(); setTimeout(()=>openItem(+u.dataset.upopen),320); return; }
+  const o = e.target.closest("[data-open]"); if(o){ openItem(+o.dataset.open); return; }
+  const t = e.target.closest(".tab"); if(t){ setTab(t.dataset.t); }
+});
+
+/* search */
+$("#q").addEventListener("input", e=>{ $("#qclr").hidden = !e.target.value; renderMenu(e.target.value); });
+$("#qclr").onclick = ()=>{ $("#q").value=""; $("#qclr").hidden=true; renderMenu(""); $("#q").focus(); };
+
+/* tabs follow scroll */
+function setTab(id){ document.querySelectorAll(".tab").forEach(a=>{ const on=a.dataset.t===id; a.classList.toggle("on",on); if(on){ const r=$("#tabs"); r.scrollTo({left:a.offsetLeft - r.clientWidth/2 + a.clientWidth/2, behavior:"smooth"}); } }); }
+let io;
+const rio = ("IntersectionObserver" in window) ? new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add("vis"); seen.add(en.target.id); rio.unobserve(en.target); } }), {rootMargin:"0px 0px -6% 0px"}) : null;
+function observe(){
+  document.querySelectorAll("section.rv").forEach(s=> rio ? rio.observe(s) : s.classList.add("vis"));
+  if(io) io.disconnect();
+  io = new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting) setTab(en.target.id); }), {rootMargin:"-30% 0px -65% 0px"});
+  document.querySelectorAll("section.cat").forEach(s=>io.observe(s));
+}
+
+$("#payKey").textContent = window.CONFIG.llavePago;
+if(window.CONFIG.demo) $("#demoTag").hidden = false;
+renderTabs(); renderFeat(); renderGrid(); renderMenu(); refresh();
+</script>
+</body>
+</html>
