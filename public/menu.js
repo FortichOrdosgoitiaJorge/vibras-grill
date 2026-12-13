@@ -56,7 +56,7 @@ window.MENU = [
   {n:"Arepa Mixta", p:16000},
   {n:"Porción", p:6000}]},
  {id:"asados", t:"Asados", g:"fuertes", items:[
-  {n:"Churrasco", p:22000, d:"Con ensalada y chimichurri.", o:{t:"Elige el acompañante", v:["Papas a la francesa","Patacones","Papas al vapor"]}, f:1},
+  {n:"Churrasco", p:22500, d:"Con ensalada y chimichurri.", o:{t:"Elige el acompañante", v:["Papas a la francesa","Patacones","Papas al vapor"]}, f:1},
   {n:"Punta de Anca", p:22000, d:"Con ensalada y chimichurri.", o:{t:"Elige el acompañante", v:["Papas a la francesa","Patacones"]}},
   {n:"Cerdo al vapor", p:17000, d:"Papas al vapor, ensalada, chimichurri."},
   {n:"Cerdo", p:22000, d:"Con ensalada y chimichurri.", o:{t:"Elige el acompañante", v:["Papas a la francesa","Patacones"]}},
